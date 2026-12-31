@@ -1,0 +1,16 @@
+# Python 3.10/3.11: TensorFlow 2/Keras 2 notebook profile.
+# Use requirements-tf1-legacy.txt in a SEPARATE archival environment for
+# notebooks using tf.Session, tf.placeholder, tf.contrib or old MNIST loaders.
+# Colab-only google.colab cells require Colab or local code replacements.
+notebook
+ipykernel
+ipython
+numpy>=1.22,<1.24
+pandas<2
+matplotlib
+scikit-learn<1.4
+tensorflow==2.12.1
+keras==2.12.0
+pillow
+six
+tqdm
