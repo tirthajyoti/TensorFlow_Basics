@@ -6,3 +6,18 @@
 * Basic convolutional networks using TensorFlow
 * Basic recurrent neural networks using TensorFlow
 * Google colab Notebooks (based on the ***["Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning"](https://www.coursera.org/learn/introduction-tensorflow/home/info)*** course from [deeplearning.ai](https://www.deeplearning.ai/) on the **[fashion MNIST dataset](https://github.com/zalandoresearch/fashion-mnist)**
+
+
+## Reproducible notebook execution
+
+Use Python 3.12 or 3.13 in an isolated environment. From the repository root:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py --ci
+```
+
+Use `python -m notebook` for interactive exploration. GitHub Actions executes
+all notebooks in new kernels and uploads outputs as artifacts; checked-in
+notebooks intentionally have no stale execution outputs. See MODERNIZATION_REPORT.md.
