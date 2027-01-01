@@ -1,0 +1,19 @@
+# Archival TF1 graph/Session/contrib/Estimator examples: Python 3.7 on x86_64.
+# Unsupported historical stack; isolate it and do not use for production.
+# Some historical dependencies are source-only (e.g. gast 0.2.2); a
+# complete cross-platform binary-wheel resolution could not be verified.
+# Use this instead of requirements.txt, never install both into one environment.
+notebook<7
+ipykernel<7
+ipython<8
+numpy<1.19
+pandas<1.4
+matplotlib<3.6
+scikit-learn<1.1
+tensorflow==1.15.5
+keras==2.3.1
+h5py<3
+protobuf<4
+pillow
+six
+tqdm
